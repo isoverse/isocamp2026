@@ -5,7 +5,7 @@
 1. Download and install [R](https://cloud.r-project.org/) (should be >= 4.5)
 1. Download and install [RStudio](https://posit.co/download/rstudio-desktop) (more beginner friendly) or [Positron](https://positron.posit.co/download.html) (more powerful)
 1. If you are working on Windows, download and install Rtools (for the latest R version 4.5 and 4.6, use [RTools4.5](https://cran.r-project.org/bin/windows/Rtools/rtools45/rtools.html)) - note that this step won't be necessary anymore once [**isoreader2**](https://isoreader2.isoverse.org/) is available on CRAN
-1. Download and unzip this [workshop folder](https://github.com/isoverse/asita2026/archive/refs/heads/main.zip) on your computer
+1. Download and unzip this [workshop folder](https://github.com/isoverse/isocamp2026/archive/refs/heads/main.zip) on your computer
 1. Start RStudio or Positron
 1. Open the workshop folder project: in Rstudio `File` -> `Open project`, in Positron `File` -> `Open folder` and navigate to the downloaded `asita2026-main` folder
 1. In the **Console** at the bottom, copy the following commands and hit enter to execute them:
